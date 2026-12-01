@@ -12,6 +12,7 @@ Claude、OpenAI、Google AI 等服务的 Surge 域名分流清单。同一份 `.
 | [OpenAI.list](rules/OpenAI.list) | OpenAI、ChatGPT、Codex、Sora 及部分专用资源 |
 | [GoogleAI.list](rules/GoogleAI.list) | Gemini、AI Studio、NotebookLM、Antigravity 及相关登录/API |
 | [AIShared.list](rules/AIShared.list) | 登录、验证、支付、客服和统计等共享依赖 |
+| [MetaAI.list](rules/MetaAI.list) | Meta AI、Muse、Muse Code 和 Meta Model API；不包含社交应用的共用域名 |
 | [OtherAI.list](rules/OtherAI.list) | 其他已纳入清单的 AI 服务 |
 
 这些清单不是各厂商全部域名的官方完整列表。`AIShared.list` 中的服务也可能被其他应用使用，匹配它们会影响这些应用对相同域名的访问。Google 登录域名同样不只用于 AI。
