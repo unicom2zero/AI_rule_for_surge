@@ -1,0 +1,8 @@
+# Surge domain rules: MetaAI.list
+# Shared by [Rule] routing and [Host] encrypted DNS.
+# Muse personal agent, including applink.muse.ai.
+DOMAIN-SUFFIX,muse.ai
+# Meta AI, Vibes, Muse Code, and Meta Model API (dev.meta.ai and api.meta.ai).
+DOMAIN-SUFFIX,meta.ai
+# Official Meta AI product and research site.
+DOMAIN,ai.meta.com
