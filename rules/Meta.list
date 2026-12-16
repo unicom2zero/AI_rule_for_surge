@@ -1,0 +1,31 @@
+# Surge traffic rules: Meta.list
+# Main Meta services and shared infrastructure; not an exhaustive inventory.
+# Use in [Rule]. The logical rule is not intended for [Host] DNS mapping.
+# Keep MetaAI.list separate. Shared hosts may also serve in-app AI features.
+
+# Meta accounts, Graph (including meta.graph.meta.com), and corporate services.
+AND,((DOMAIN-SUFFIX,meta.com),(NOT,((DOMAIN-SUFFIX,ai.meta.com))))
+
+# Facebook and Messenger.
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+
+# Instagram, Threads, and WhatsApp.
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+
+# Meta Quest and shared content delivery.
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,cdninstagram.com
