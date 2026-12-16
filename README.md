@@ -13,6 +13,7 @@ Claude、OpenAI、Google AI 等服务的 Surge 域名分流清单。同一份 `.
 | [GoogleAI.list](rules/GoogleAI.list) | Gemini、AI Studio、NotebookLM、Antigravity 及相关登录/API |
 | [AIShared.list](rules/AIShared.list) | 登录、验证、支付、客服和统计等共享依赖 |
 | [MetaAI.list](rules/MetaAI.list) | Meta AI、Muse、Muse Code 和 Meta Model API；不包含社交应用的共用域名 |
+| [Meta.list](rules/Meta.list) | Meta 非 AI 主域名、社交应用和共享基础设施；仅用于 `[Rule]` |
 | [OtherAI.list](rules/OtherAI.list) | 其他已纳入清单的 AI 服务 |
 
 这些清单不是各厂商全部域名的官方完整列表。`AIShared.list` 中的服务也可能被其他应用使用，匹配它们会影响这些应用对相同域名的访问。Google 登录域名同样不只用于 AI。
@@ -33,6 +34,8 @@ RULE-SET,https://raw.githubusercontent.com/unicom2zero/AI_rule_for_surge/main/ru
 `extended-matching` 让规则集也能按 TLS SNI 等信息匹配，覆盖应用先解析成 IPv4/IPv6 地址再连接的情况。它不代表没有 SNI 的任意 IP 连接都能识别成对应服务。
 
 不要同时保留原来相同的逐条 AI 域名规则，否则会产生重复维护。已有的进程规则应根据原有优先级单独保留，例如 Antigravity 的 `language_server` 进程规则；进程规则不能用来决定 DNS 查询属于哪个应用。
+
+`Meta.list` 单独使用：放在 `MetaAI.list` 之后、通用代理规则之前。清单不含 `muse.ai` 和 `meta.ai`，并排除 `ai.meta.com`；共享 Graph/CDN 可能同时服务 AI 和非 AI 功能，无法仅凭域名区分。请勿将 `Meta.list` 用于 `[Host]`。
 
 ## AI 域名的加密 DNS
 
