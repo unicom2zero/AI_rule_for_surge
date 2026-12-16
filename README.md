@@ -11,6 +11,7 @@ Claude、OpenAI、Google AI 等服务的 Surge 域名分流清单。同一份 `.
 | [Claude.list](rules/Claude.list) | Claude、Anthropic 及对应日志域名 |
 | [OpenAI.list](rules/OpenAI.list) | OpenAI、ChatGPT、Codex、Sora 及部分专用资源 |
 | [GoogleAI.list](rules/GoogleAI.list) | Gemini、AI Studio、NotebookLM、Antigravity 及相关登录/API |
+| [Google.list](rules/Google.list) | Google 通用服务：搜索、Workspace、Android、YouTube 和共享基础设施 |
 | [AIShared.list](rules/AIShared.list) | 登录、验证、支付、客服和统计等共享依赖 |
 | [MetaAI.list](rules/MetaAI.list) | Meta AI、Muse、Muse Code 和 Meta Model API；不包含社交应用的共用域名 |
 | [Meta.list](rules/Meta.list) | Meta 非 AI 主域名、社交应用和共享基础设施；仅用于 `[Rule]` |
@@ -36,6 +37,8 @@ RULE-SET,https://raw.githubusercontent.com/unicom2zero/AI_rule_for_surge/main/ru
 不要同时保留原来相同的逐条 AI 域名规则，否则会产生重复维护。已有的进程规则应根据原有优先级单独保留，例如 Antigravity 的 `language_server` 进程规则；进程规则不能用来决定 DNS 查询属于哪个应用。
 
 `Meta.list` 单独使用：放在 `MetaAI.list` 之后、通用代理规则之前。清单不含 `muse.ai` 和 `meta.ai`，并排除 `ai.meta.com`；共享 Graph/CDN 可能同时服务 AI 和非 AI 功能，无法仅凭域名区分。请勿将 `Meta.list` 用于 `[Host]`。
+
+`Google.list` 用于通用流量分流：放在 `GoogleAI.list`、独立 YouTube 分流和广告拦截之后，其他通用兜底规则之前。它包含 `google.com`、`googleapis.com` 等共享后缀，AI 清单里的登录、API 和下载例外继续由前置 `GoogleAI.list` 优先匹配。只启用通用清单不能排除全部 AI 流量。若已有第三方 Google 通用清单，可换成此清单，不必同时启用。
 
 ## AI 域名的加密 DNS
 
