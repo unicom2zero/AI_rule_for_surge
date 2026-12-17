@@ -28,10 +28,21 @@ DOMAIN,colab.google
 DOMAIN,developerprofiles-pa.googleapis.com
 DOMAIN,oauth2.googleapis.com
 DOMAIN,www.googleapis.com
-DOMAIN,lh3.googleusercontent.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN,antigravity-unleash.goog
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,antigravity.google.com
-DOMAIN,storage.googleapis.com
+
+# Google sign-in and reCAPTCHA. Keep video, Photos and bulk storage out.
+# www.google.com also includes Search. Only the YouTube login host is included.
+DOMAIN,myaccount.google.com
+DOMAIN,accounts.gstatic.com
+DOMAIN,accounts.youtube.com
+DOMAIN,securetoken.googleapis.com
+DOMAIN,identitytoolkit.googleapis.com
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,recaptcha.google.com
+DOMAIN,recaptchaenterprise.googleapis.com
+DOMAIN,www.gstatic.com
+DOMAIN,www.google.com
