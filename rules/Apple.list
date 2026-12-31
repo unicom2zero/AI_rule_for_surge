@@ -1,25 +1,11 @@
-# Matrix27 managed copy
-# Upstream: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_All_No_Resolve.list
-# NAME: Apple
-# AUTHOR: blackmatrix7
-# REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2026-10-28 05:41:06
-# DOMAIN: 9
-# DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 1550
-# IP-CIDR: 10
-# IP-CIDR6: 3
-# PROCESS-NAME: 13
-# USER-AGENT: 23
-# TOTAL: 1615
+# Matrix27 · 其余 Apple 域名、历史品牌条目和 IP 兜底
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_All_No_Resolve.list
+# Reference: https://support.apple.com/en-us/101555
 DOMAIN,apple-events.akamaized.net
-DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
-DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,beatselectronicsllc.tt.omtrdc.net
 DOMAIN,e16991.b.akamaiedge.net
 DOMAIN,edge.apple
 DOMAIN,icons.axm-usercontent-apple.com
-DOMAIN,lookup-api.apple.com.edgekey.net
 DOMAIN,p-events-delivery.akamaized.net
 DOMAIN-SUFFIX,100beatscheap.com
 DOMAIN-SUFFIX,1monsterbeatsbydreus.com
@@ -56,7 +42,6 @@ DOMAIN-SUFFIX,airtunes.com
 DOMAIN-SUFFIX,airtunes.info
 DOMAIN-SUFFIX,airtunes.net
 DOMAIN-SUFFIX,ajtalk.com
-DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,albeats.com
 DOMAIN-SUFFIX,alchemysynth.com
 DOMAIN-SUFFIX,annstores.net
@@ -69,21 +54,15 @@ DOMAIN-SUFFIX,appl-e.com
 DOMAIN-SUFFIX,appl.com
 DOMAIN-SUFFIX,appl4e.com
 DOMAIN-SUFFIX,appla.com
-DOMAIN-SUFFIX,appldnld.apple.com.edgesuite.net
 DOMAIN-SUFFIX,apple-darwin.com
 DOMAIN-SUFFIX,apple-darwin.net
 DOMAIN-SUFFIX,apple-darwin.org
-DOMAIN-SUFFIX,apple-dns.cn
-DOMAIN-SUFFIX,apple-dns.com
-DOMAIN-SUFFIX,apple-dns.com.cn
 DOMAIN-SUFFIX,apple-enews.com
 DOMAIN-SUFFIX,apple-expo.com
 DOMAIN-SUFFIX,apple-expo.eu
 DOMAIN-SUFFIX,apple-hk.com
 DOMAIN-SUFFIX,apple-ibooks.cn
 DOMAIN-SUFFIX,apple-inc.net
-DOMAIN-SUFFIX,apple-mapkit.com
-DOMAIN-SUFFIX,apple-maps.cn
 DOMAIN-SUFFIX,apple-online.com
 DOMAIN-SUFFIX,apple-usa.net
 DOMAIN-SUFFIX,apple.ae
@@ -235,7 +214,6 @@ DOMAIN-SUFFIX,appleonline.net
 DOMAIN-SUFFIX,appleoriginalproductions.com
 DOMAIN-SUFFIX,appleos.tv
 DOMAIN-SUFFIX,applepencil.net
-DOMAIN-SUFFIX,applepodcasts.com
 DOMAIN-SUFFIX,applepremiumreseller.com.au
 DOMAIN-SUFFIX,applepremiumresellers.com.au
 DOMAIN-SUFFIX,applereach.com
@@ -595,7 +573,6 @@ DOMAIN-SUFFIX,casquemonsterbeats.com
 DOMAIN-SUFFIX,casquemonsterbeatsbydre2013.com
 DOMAIN-SUFFIX,casquesbeatsaudio.com
 DOMAIN-SUFFIX,catalina.hk
-DOMAIN-SUFFIX,cdn-apple-mapkit.com
 DOMAIN-SUFFIX,cheap-beats-by-dre.net
 DOMAIN-SUFFIX,cheap-beatsbydre.com
 DOMAIN-SUFFIX,cheapbagshoes.com
@@ -787,7 +764,6 @@ DOMAIN-SUFFIX,gmnetworks.net
 DOMAIN-SUFFIX,gobeatsye.com
 DOMAIN-SUFFIX,gobuyonlinestore.net
 DOMAIN-SUFFIX,goodsdunk.net
-DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
 DOMAIN-SUFFIX,headphonepubs.com
 DOMAIN-SUFFIX,headphones-cool.com
 DOMAIN-SUFFIX,headphones-dre.com
@@ -839,7 +815,6 @@ DOMAIN-SUFFIX,ischool.com
 DOMAIN-SUFFIX,islamiccenterofnewlondon.com
 DOMAIN-SUFFIX,italiabeatsbydrdre.com
 DOMAIN-SUFFIX,itools.info
-DOMAIN-SUFFIX,itunes.com.edgekey.net
 DOMAIN-SUFFIX,iwork.com
 DOMAIN-SUFFIX,iwork.se
 DOMAIN-SUFFIX,iwork.wang
@@ -862,7 +837,6 @@ DOMAIN-SUFFIX,ls.apple.com.edgesuite.net
 DOMAIN-SUFFIX,luckyissue.com
 DOMAIN-SUFFIX,lyzsxx.com
 DOMAIN-SUFFIX,mac-mini.com
-DOMAIN-SUFFIX,mac.com
 DOMAIN-SUFFIX,mac.com.au
 DOMAIN-SUFFIX,mac.eu
 DOMAIN-SUFFIX,mac.rs
@@ -962,7 +936,6 @@ DOMAIN-SUFFIX,mybeatsbydrestudio.com
 DOMAIN-SUFFIX,mybeatsbydreuk.com
 DOMAIN-SUFFIX,mybeatscheapbydre.com
 DOMAIN-SUFFIX,myferrariheadphones.com
-DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,namemybeats.com
 DOMAIN-SUFFIX,neborder.com
 DOMAIN-SUFFIX,negozimonsterbeats.com
@@ -1035,7 +1008,6 @@ DOMAIN-SUFFIX,sanvaras.com
 DOMAIN-SUFFIX,scnshop.cc
 DOMAIN-SUFFIX,services-apple.net
 DOMAIN-SUFFIX,servicetalk.io
-DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,shoers.com
 DOMAIN-SUFFIX,shoestop2.com
 DOMAIN-SUFFIX,shop-headphones.net
@@ -1153,7 +1125,6 @@ DOMAIN-SUFFIX,apple-itunes.cn
 DOMAIN-SUFFIX,apple-pay.com
 DOMAIN-SUFFIX,apple-pay.rs
 DOMAIN-SUFFIX,apple-pay.wang
-DOMAIN-SUFFIX,appleaccount.net
 DOMAIN-SUFFIX,appleappstore.cn
 DOMAIN-SUFFIX,appleappstore.net
 DOMAIN-SUFFIX,appleappstore.tv
@@ -1165,7 +1136,6 @@ DOMAIN-SUFFIX,appleid-applemx.us
 DOMAIN-SUFFIX,appleid-iclou.com
 DOMAIN-SUFFIX,appleid-uk.us
 DOMAIN-SUFFIX,appleid.berlin
-DOMAIN-SUFFIX,appleid.com
 DOMAIN-SUFFIX,appleid.hamburg
 DOMAIN-SUFFIX,appleid.hk
 DOMAIN-SUFFIX,applemx-icloud.com
@@ -1190,10 +1160,6 @@ DOMAIN-SUFFIX,applepay.info
 DOMAIN-SUFFIX,applepay.jp
 DOMAIN-SUFFIX,applepay.rs
 DOMAIN-SUFFIX,applepay.tv
-DOMAIN-SUFFIX,applepaycash.cn
-DOMAIN-SUFFIX,applepaycash.com.cn
-DOMAIN-SUFFIX,applepaycash.net
-DOMAIN-SUFFIX,applepaycash.tv
 DOMAIN-SUFFIX,applepaymerchantsupplies.info
 DOMAIN-SUFFIX,applepaysupplies.berlin
 DOMAIN-SUFFIX,applepaysupplies.cn
@@ -1204,42 +1170,13 @@ DOMAIN-SUFFIX,applepaysupplies.net
 DOMAIN-SUFFIX,applepaysupplies.tv
 DOMAIN-SUFFIX,applewallet.com
 DOMAIN-SUFFIX,applewallet.tv
-DOMAIN-SUFFIX,appstore.co.id
-DOMAIN-SUFFIX,appstore.com
-DOMAIN-SUFFIX,appstore.hk
-DOMAIN-SUFFIX,appstore.my
-DOMAIN-SUFFIX,appstore.ph
 DOMAIN-SUFFIX,appstoreapple.cn
 DOMAIN-SUFFIX,asto.re
-DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,darwinsource.com
 DOMAIN-SUFFIX,darwinsource.org
 DOMAIN-SUFFIX,darwinsourcecode.com
 DOMAIN-SUFFIX,icloud-apple.cn
-DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud-isupport.com
-DOMAIN-SUFFIX,icloud-sandbox.com
-DOMAIN-SUFFIX,icloud.ch
-DOMAIN-SUFFIX,icloud.com
-DOMAIN-SUFFIX,icloud.com.cn
-DOMAIN-SUFFIX,icloud.de
-DOMAIN-SUFFIX,icloud.ee
-DOMAIN-SUFFIX,icloud.fi
-DOMAIN-SUFFIX,icloud.fr
-DOMAIN-SUFFIX,icloud.hu
-DOMAIN-SUFFIX,icloud.ie
-DOMAIN-SUFFIX,icloud.is
-DOMAIN-SUFFIX,icloud.jp
-DOMAIN-SUFFIX,icloud.lv
-DOMAIN-SUFFIX,icloud.net.cn
-DOMAIN-SUFFIX,icloud.om
-DOMAIN-SUFFIX,icloud.org
-DOMAIN-SUFFIX,icloud.pt
-DOMAIN-SUFFIX,icloud.ro
-DOMAIN-SUFFIX,icloud.se
-DOMAIN-SUFFIX,icloud.si
-DOMAIN-SUFFIX,icloud.sk
-DOMAIN-SUFFIX,icloud.vn
 DOMAIN-SUFFIX,icloudads.net
 DOMAIN-SUFFIX,icloudapple.cn
 DOMAIN-SUFFIX,icloudbox.net
@@ -1267,7 +1204,6 @@ DOMAIN-SUFFIX,itunes-radio.net
 DOMAIN-SUFFIX,itunes.ca
 DOMAIN-SUFFIX,itunes.co
 DOMAIN-SUFFIX,itunes.co.th
-DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,itunes.hk
 DOMAIN-SUFFIX,itunes.mx
 DOMAIN-SUFFIX,itunes.org
@@ -1277,22 +1213,13 @@ DOMAIN-SUFFIX,itunes12days.com
 DOMAIN-SUFFIX,itunesapple.cn
 DOMAIN-SUFFIX,itunesessentials.com
 DOMAIN-SUFFIX,itunesfestivals.com
-DOMAIN-SUFFIX,itunesiradio.com
 DOMAIN-SUFFIX,ituneslatino.com
 DOMAIN-SUFFIX,ituneslogin.net
-DOMAIN-SUFFIX,itunesmatch.com
 DOMAIN-SUFFIX,itunesparty.com
-DOMAIN-SUFFIX,itunesradio.cn
-DOMAIN-SUFFIX,itunesradio.com
-DOMAIN-SUFFIX,itunesradio.com.cn
-DOMAIN-SUFFIX,itunesradio.rio
-DOMAIN-SUFFIX,itunesradio.tv
-DOMAIN-SUFFIX,itunesradio.tw
 DOMAIN-SUFFIX,itunesstore.co
 DOMAIN-SUFFIX,itunesu.com
 DOMAIN-SUFFIX,itunesu.net
 DOMAIN-SUFFIX,iutunes.com
-DOMAIN-SUFFIX,me.com
 DOMAIN-SUFFIX,myappleid.com
 DOMAIN-SUFFIX,myicloud.net
 DOMAIN-SUFFIX,mylcloud.net
@@ -1527,23 +1454,6 @@ DOMAIN-SUFFIX,wwwipodlounge.com
 DOMAIN-SUFFIX,wwwmacbookair.com
 DOMAIN-SUFFIX,apple.comscoreresearch.com
 DOMAIN-SUFFIX,appleenews.com
-DOMAIN-SUFFIX,applemusic.berlin
-DOMAIN-SUFFIX,applemusic.co
-DOMAIN-SUFFIX,applemusic.com.au
-DOMAIN-SUFFIX,applemusic.hamburg
-DOMAIN-SUFFIX,applemusic.wang
-DOMAIN-SUFFIX,applemusicconnect.com
-DOMAIN-SUFFIX,applemusicfestival.com
-DOMAIN-SUFFIX,applenews.berlin
-DOMAIN-SUFFIX,applenews.hamburg
-DOMAIN-SUFFIX,applenews.tv
-DOMAIN-SUFFIX,applenewsformat.com
-DOMAIN-SUFFIX,appletv.com
-DOMAIN-SUFFIX,appletv.fr
-DOMAIN-SUFFIX,appletv.wang
-DOMAIN-SUFFIX,appletv4.cn
-DOMAIN-SUFFIX,appletv4.com.cn
-DOMAIN-SUFFIX,appletvapp.apple
 DOMAIN-SUFFIX,i-book.com
 DOMAIN-SUFFIX,i-book.net
 DOMAIN-SUFFIX,ibook.co.nz
@@ -1561,23 +1471,11 @@ DOMAIN-SUFFIX,iphoto.se
 DOMAIN-SUFFIX,iphoto.wang
 DOMAIN-SUFFIX,musickit.net
 DOMAIN-SUFFIX,wwwapplemusic.com
-DOMAIN-SUFFIX,applemusic.com
-DOMAIN-SUFFIX,apple-dns.net
-DOMAIN-SUFFIX,apple.news
-DOMAIN-SUFFIX,appsto.re
 DOMAIN-SUFFIX,cdn-apple.com
-DOMAIN-SUFFIX,digicert.com
-DOMAIN-SUFFIX,apple-cloudkit.com
-DOMAIN-SUFFIX,apple-livephotoskit.com
 DOMAIN-SUFFIX,apzones.com
-DOMAIN-SUFFIX,icloud-content.com.cn
 DOMAIN-KEYWORD,apple-support.akadns.net
 DOMAIN-KEYWORD,apple.com.akadns.net
 DOMAIN-KEYWORD,apple.com.edgekey.net
-DOMAIN-KEYWORD,buy.itunes.apple.com
-DOMAIN-KEYWORD,smp-device
-DOMAIN-KEYWORD,testflight
-DOMAIN-KEYWORD,icloud.com.akadns.net
 IP-CIDR,139.178.128.0/18,no-resolve
 IP-CIDR,144.178.0.0/19,no-resolve
 IP-CIDR,144.178.36.0/22,no-resolve
@@ -1591,39 +1489,6 @@ IP-CIDR,65.199.22.0/23,no-resolve
 IP-CIDR6,2403:300::/32,no-resolve
 IP-CIDR6,2620:149::/32,no-resolve
 IP-CIDR6,2a01:b740::/32,no-resolve
-USER-AGENT,*FindMyiPhone?
-USER-AGENT,*Music?
 USER-AGENT,*WeatherFoundation*
-USER-AGENT,*com.apple.Maps?
-USER-AGENT,*com.apple.mobileme.fmip1
-USER-AGENT,FMDClient*
-USER-AGENT,FMFD*
-USER-AGENT,FindMyFriends*
-USER-AGENT,FindMyiPhone*
-USER-AGENT,Maps*
-USER-AGENT,Wallet*
-USER-AGENT,com.apple.Maps
-USER-AGENT,com.apple.appstored*
-USER-AGENT,fmflocatord*
-USER-AGENT,geod*
-USER-AGENT,locationd*
-USER-AGENT,passd*
-USER-AGENT,Music*
-USER-AGENT,AppleNews*
-USER-AGENT,AppleTV*
-USER-AGENT,com.apple.news*
-USER-AGENT,com.apple.trustd*
-USER-AGENT,com.apple.tv*
-PROCESS-NAME,CoreLocationAgent
 PROCESS-NAME,WeatherWidget
-PROCESS-NAME,apsd
-PROCESS-NAME,com.apple.Maps
-PROCESS-NAME,findmydevice-user-agent
-PROCESS-NAME,fmfd
-PROCESS-NAME,mapspushd
-PROCESS-NAME,netbiosd
-PROCESS-NAME,trustd
-PROCESS-NAME,com.apple.geod
-PROCESS-NAME,Music
 PROCESS-NAME,LookupViewService
-PROCESS-NAME,TV

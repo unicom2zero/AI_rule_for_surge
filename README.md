@@ -16,6 +16,16 @@ Claude、OpenAI、Google AI 等服务的 Surge 域名分流清单。同一份 `.
 | [MetaAI.list](rules/MetaAI.list) | Meta AI、Muse、Muse Code 和 Meta Model API；不包含社交应用的共用域名 |
 | [Meta.list](rules/Meta.list) | Meta 非 AI 主域名、社交应用和共享基础设施；仅用于 `[Rule]` |
 | [OtherAI.list](rules/OtherAI.list) | 其他已纳入清单的 AI 服务 |
+| [AppleAI.list](rules/AppleAI.list) | Apple Intelligence、Siri、搜索与专用中继 → AI |
+| [AppleSystem.list](rules/AppleSystem.list) | APNs、账号、支付、定位、证书等 → DIRECT |
+| [AppleCloud.list](rules/AppleCloud.list) | iCloud、照片、备份、系统更新 → DIRECT |
+| [AppleMedia.list](rules/AppleMedia.list) | Music、TV、News、Podcasts、Shazam → 独立媒体组（默认直连） |
+| [AppleStore.list](rules/AppleStore.list) | App Store、TestFlight、开发者、共享商店资源 → Apple |
+| [Apple.list](rules/Apple.list) | 其余 Apple 域名、历史品牌条目及 IP 兜底 → Apple |
+
+**Apple 迁移**：原 Apple.list 已拆分，不能只订阅兜底文件。按上表六份 Apple 清单的先后顺序加载，开启 extended-matching；IP 规则不主动解析。AppleAI 优先于 apple-dns.net，媒体专用子域优先于 itunes.apple.com。共享 CDN 无法仅凭域名区分全部应用；无主机名的连接可能落到 IP 兜底。APNs 另匹配 apsd 和 17.0.0.0/8 的 TCP 5223 端口。仅 AppleAI 使用 AI 专用 DNS，其余沿用默认 DNS。
+
+参考 [Apple 网络清单](https://support.apple.com/zh-cn/101555) 和文件头的上游来源。CloudKit 网关、iCloud 检测、诊断和专用代理配置归 iCloud；定位归系统。移除共享的 akadns.net、crashlytics.com、digicert.com 整域匹配，DigiCert 仅列出证书检查主机。
 
 这些清单不是各厂商全部域名的官方完整列表。`AIShared.list` 中的服务也可能被其他应用使用，匹配它们会影响这些应用对相同域名的访问。Google 登录域名同样不只用于 AI。
 

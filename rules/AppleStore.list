@@ -1,0 +1,27 @@
+# Matrix27 · App Store、TestFlight、开发者服务及共享商店资源
+# Source: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_All_No_Resolve.list
+# Reference: https://support.apple.com/en-us/101555
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,appstore.apple.com
+DOMAIN-SUFFIX,apps-marketplace.apple.com
+DOMAIN-SUFFIX,testflight.apple.com
+DOMAIN-SUFFIX,developer.apple.com
+DOMAIN-SUFFIX,devimages-cdn.apple.com
+DOMAIN-SUFFIX,appstoreconnect.apple.com
+DOMAIN-SUFFIX,ppq.apple.com
+DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
+DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
+DOMAIN,lookup-api.apple.com.edgekey.net
+DOMAIN-SUFFIX,itunes.com.edgekey.net
+DOMAIN-SUFFIX,mzstatic.com
+DOMAIN-SUFFIX,appstore.co.id
+DOMAIN-SUFFIX,appstore.com
+DOMAIN-SUFFIX,appstore.hk
+DOMAIN-SUFFIX,appstore.my
+DOMAIN-SUFFIX,appstore.ph
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-KEYWORD,buy.itunes.apple.com
+DOMAIN-KEYWORD,testflight
+USER-AGENT,com.apple.appstored*
+DOMAIN-SUFFIX,appsto.re
